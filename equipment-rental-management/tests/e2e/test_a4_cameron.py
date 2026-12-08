@@ -16,9 +16,9 @@ def test_delete_renter_and_equipment(page: Page):
     page.get_by_role("button", name="Add Renter").click()
 
     page.get_by_role("link", name="Equipment", exact=True).click()
-    page.get_by_role("button", name="Delete").click()
+    page.get_by_role("row").filter(has_text="Kayak").get_by_role("button", name="Delete").click()
     page.get_by_role("link", name="Renters", exact=True).click()
-    page.get_by_role("button", name="Delete").click()
+    page.get_by_role("row").filter(has_text="Jane Doe").get_by_role("button", name="Delete").click()
 
     expect(page.get_by_role("row").filter(has_text="Jane Doe")).to_have_count(0)
     page.goto("http://localhost:5000/equipment")
