@@ -7,6 +7,7 @@ For these E2E tests, the exposed port 5000 is used through a local Flask server.
 ## Prerequisites
 - Install and run Docker Desktop (for Windows/macOS) or Docker Engine (Linux) using https://docs.docker.com/get-docker/
 - Install Playwright and pytest for Python 3.11
+- Install Chromium browser using Python Playwright
 
 ## Docker Build/Run/Stop Commands
 From your terminal window (Powershell, Ubuntu, etc.), with a Python virtual environment running:
